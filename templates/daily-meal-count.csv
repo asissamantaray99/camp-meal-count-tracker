@@ -1,0 +1,4 @@
+Date,Camp,Site,Meal Type,Food Preference,Headcount,Vendor,Quantity Ordered,Quantity Consumed,Remarks
+2026-01-05,Camp A,Site 1,Breakfast,North Indian,120,Vendor 1,120,115,
+2026-01-05,Camp A,Site 1,Lunch,Pakistani,95,Vendor 1,95,95,
+2026-01-05,Camp B,Site 2,Dinner,South Indian,80,Vendor 2,85,78,5 extra ordered
